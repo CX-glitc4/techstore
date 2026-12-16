@@ -1,0 +1,9 @@
+CODIGO DE LA EVALUACION INTEGRAL - TechStore S.A.C.
+
+P1_BaseDatos_Migraciones  -> migracion de productos, modelo Producto, seeder, script SQL, config .env
+P2_Autenticacion          -> AuthController (registro, login, logout), rutas con middleware auth, vistas login/registro
+P3_CRUD_Productos         -> ProductoController (index, create, store, edit, update, destroy) y vistas Blade
+P4_Validaciones_Blade     -> plantilla principal (@extends/@section). Las reglas de validacion estan en ProductoController (P3)
+P5_Entrega                -> comandos para ejecutar el proyecto
+
+Estos archivos son copias. El proyecto que funciona esta en las carpetas app, database, resources y routes.

@@ -1,0 +1,5 @@
+composer install
+php artisan key:generate
+php artisan migrate:fresh --seed
+php artisan serve
+Usuario de prueba: admin@techstore.com / admin12345
